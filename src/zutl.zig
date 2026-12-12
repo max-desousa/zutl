@@ -5,3 +5,4 @@
 //! given module, that can be done too.
 
 pub const Dir = @import("Dir.zig");
+pub const Net = @import("Net.zig");
